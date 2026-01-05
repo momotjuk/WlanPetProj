@@ -1,4 +1,12 @@
 <resources>
     <string name="app_name">WelanPetProj</string>
     <string name="hello_world">Hello World</string>
+    <!-- Стрінги для екрану логіну -->
+    <string name="login_email_hint">Email</string>
+    <string name="login_password_hint">Пароль</string>
+    <string name="login_button_text">Увійти</string>
+    <string name="login_no_account_text">Ще не маєте акаунта?
+        <b>Зареєструватися</b>
+    </string>
+
 </resources>

@@ -3,12 +3,23 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/nav_graph"
-    app:startDestination="@id/helloFragment">
+    app:startDestination="@id/loginFragment">
 
     <fragment
         android:id="@+id/helloFragment"
         android:name="com.example.welanpetproj.HelloFragment"
         android:label="Hello Fragment"
         tools:layout="@layout/fragment_hello" />
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.welanpetproj.LoginFragment"
+        android:label="fragment_login"
+        tools:layout="@layout/fragment_login" >
+        <action
+            android:id="@+id/action_loginFragment_to_helloFragment"
+            app:destination="@id/helloFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true"/>
+    </fragment>
 
 </navigation>
