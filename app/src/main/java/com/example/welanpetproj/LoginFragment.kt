@@ -34,11 +34,7 @@ class LoginFragment : Fragment() {
         }
 
         binding.textViewRegister.setOnClickListener {
-            Toast.makeText(
-                requireContext(),
-                "Перехід на екран реєстрації...",
-                Toast.LENGTH_SHORT
-            ).show()
+            findNavController().navigate(R.id.action_loginFragment_to_registerFragment)
         }
     }
 

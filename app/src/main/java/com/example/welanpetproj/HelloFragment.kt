@@ -5,6 +5,7 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.fragment.app.Fragment
+import androidx.navigation.fragment.findNavController
 import com.example.welanpetproj.databinding.FragmentHelloBinding
 
 class HelloFragment : Fragment() {
@@ -23,10 +24,14 @@ class HelloFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
-        
-        // TextView вже відображає текст з ресурсу strings.xml
-        // Ви можете програмно змінити текст так:
-        // binding.textViewHello.text = getString(R.string.hello_world)
+
+        binding.buttonGoToProfile.setOnClickListener {
+            findNavController().navigate(R.id.action_helloFragment_to_profileFragment)
+        }
+
+        binding.buttonGoToSettings.setOnClickListener {
+            findNavController().navigate(R.id.action_helloFragment_to_settingsFragment)
+        }
     }
 
     override fun onDestroyView() {

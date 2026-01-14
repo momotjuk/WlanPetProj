@@ -9,4 +9,32 @@
         <b>Зареєструватися</b>
     </string>
 
+    <!-- Стрінги для екрану реєстрації -->
+    <string name="register_name_hint">Ім\'я</string>
+    <string name="register_email_hint">Email</string>
+    <string name="register_password_hint">Пароль</string>
+    <string name="register_confirm_password_hint">Підтвердити пароль</string>
+    <string name="register_button_text">Зареєструватися</string>
+    <string name="register_name_error">Ім\'я має бути не менше 2 символів</string>
+    <string name="register_email_error">Некоректний email</string>
+    <string name="register_password_error">Пароль має бути не менше 6 символів</string>
+    <string name="register_confirm_password_error">Паролі не збігаються</string>
+    <string name="register_have_account_text">Вже маєте акаунт?
+        <b>Увійти</b>
+    </string>
+
+    <!-- Стрінги для екрану профілю -->
+    <string name="profile_title">Профіль</string>
+    <string name="profile_logout">Вийти</string>
+    <string name="profile_name_default">Ім\'я користувача</string>
+    <string name="profile_email_default">user@example.com</string>
+
+    <!-- Стрінги для екрану налаштувань -->
+    <string name="settings_title">Налаштування</string>
+    <string name="settings_notifications">Отримувати сповіщення</string>
+    <string name="settings_dark_theme">Темна тема</string>
+    <string name="settings_about">Про додаток</string>
+    <string name="settings_version">Версія: %s</string>
+
+
 </resources>

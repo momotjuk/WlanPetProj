@@ -14,9 +14,9 @@
         android:padding="12dp"
         android:hint="@string/login_email_hint"
         android:inputType="textEmailAddress"
-        android:background="@color/white"
-        android:textColor="@color/black"
-        android:textColorHint="@android:color/darker_gray"
+        android:background="@color/surface_dark"
+        android:textColor="@color/text_on_dark"
+        android:textColorHint="@color/text_on_dark"
         app:layout_constraintBottom_toTopOf="@+id/edit_text_password"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -25,25 +25,24 @@
 
     <!-- Поле для вводу Пароля -->
 
-    <!-- Кнопка "Увійти" -->
-
     <EditText
         android:id="@+id/edit_text_password"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
-        android:background="@color/white"
+        android:background="@color/surface_dark"
         android:hint="@string/login_password_hint"
         android:inputType="textPassword"
         android:padding="12dp"
-        android:textColor="@color/black"
-        android:textColorHint="@android:color/darker_gray"
+        android:textColor="@color/text_on_dark"
+        android:textColorHint="@color/text_on_dark"
         app:layout_constraintBottom_toTopOf="@+id/button_login"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/edit_text_email" />
 
+    <!-- Кнопка "Увійти" -->
     <Button
         android:id="@+id/button_login"
         android:layout_width="0dp"
